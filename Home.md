@@ -4,7 +4,7 @@ Highly experienced Project Full Stack Developer who has worked for some
 of the most well-known technology companies in multiple capacities ranging from app
 development to project management. Having a 15+ years of experience, working on various
 technologies and platforms for both mobile and middleware services development, and has
-worked on projects employing Agile (Scrum, Kanban, TDD & BDD) methodology.
+worked on projects employing Agile (Scrum, Kanban, LEAN, TDD & BDD) methodology.
 <br/><br/><br/>
 
 
