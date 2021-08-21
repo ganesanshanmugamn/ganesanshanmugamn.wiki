@@ -1,3 +1,2 @@
-Ganesan NATARAJAN SHANMUGAM
 ganesanshanmugam@gmail.com
-+61475125225
+tel: +61475125225
