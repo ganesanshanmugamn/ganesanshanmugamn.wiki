@@ -94,15 +94,6 @@ internal persistence.
 
 - **Client/Server Applications**
    > **Savvy Source** : This project is for Savvy Source foundation, helps parent to find a right preschool for children and educate their children using expert activity, blog, books and toys.  
-<br/>
    > **Insurance Quote Application** : This project is for an auto insurance company in US helps to place the vehicle insurance.  
-<br/>
    > **FaultManagementSystem** : Developed FaultManagementSystem based Adventnet SNMP API and FCAPS. 
-<br/>
-
-
-<!---
-ganesanshanmugamn/ganesanshanmugamn is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
 
