@@ -62,8 +62,8 @@ worked on projects employing Agile (Scrum, Kanban, TDD & BDD) methodology.
   
 # Exployment 
 - Cognizant Technology Solutions *- May'2010 - Till Date* - Architect- Cloud & Mobility Products
-- Ellaar Infotek Solutions Pvt. *- Jan' 2008 - Mar'2010*
-- Glabs Technologies Pvt Ltd *- Sep' 2005 - Jan'2008*
+- Ellaar Infotek Solutions Pvt. *- Jan' 2008 - Mar'2010*. - Sr.Software Engineer
+- Glabs Technologies Pvt Ltd *- Sep' 2005 - Jan'2008*. - Software Engineer
 
 
 # Project Experience
