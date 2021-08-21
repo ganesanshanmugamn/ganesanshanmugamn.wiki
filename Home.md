@@ -26,7 +26,7 @@ worked on projects employing Agile (Scrum, Kanban, TDD & BDD) methodology.
 <br/>
 
 
-# Role & Responsibility 
+# Responsibility 
 - Gather detailed business requirements and use cases and translate technical specifications into product requirements.
 - Provided quotes for estimated development time and costs for clients in Agile Fashion.
 - Involving the Event Storming Session and identified bounded context and prioritize components(MVP). 
@@ -61,7 +61,7 @@ worked on projects employing Agile (Scrum, Kanban, TDD & BDD) methodology.
 - GIT, VSS, Subversion & Perforce
   
 # Exployment 
-- Cognizant Technology Solutions *- May'2010 - Till Date*
+- Cognizant Technology Solutions *- May'2010 - Till Date* - Architect- Cloud & Mobility Products
 - Ellaar Infotek Solutions Pvt. *- Jan' 2008 - Mar'2010*
 - Glabs Technologies Pvt Ltd *- Sep' 2005 - Jan'2008*
 
